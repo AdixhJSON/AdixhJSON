@@ -3,7 +3,17 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+BCA graduate from Bengaluru with a specialization in Data Science & AI. I enjoy turning data and text into tools people can use.
+
+- 🎓 BCA, Acharya Institute of Graduate Studies (2025) | Data Science & AI specialization, ExcelR
+- 💼 Former Data Science & AI Intern at AI Variant, Bangalore
+- 🚀 Projects:
+  - **AI Document Assistant:** RAG app for PDF Q&A with page citations and summaries (FAISS, Gemini API, Streamlit)
+  - **Review Sentiment Analysis:** NLP on Samsung phone reviews (TF-IDF, SVM, Streamlit)
+  - **Gemini Chatbot:** web app built with HTML, CSS, JavaScript and the Gemini API
+- 🛠️ Skills: Python, SQL, Machine Learning, NLP
+- 🔍 Open to Data Analyst, Data Science and AI/ML roles.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
