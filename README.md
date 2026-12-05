@@ -34,4 +34,3 @@ BCA graduate from Bengaluru with a specialization in Data Science & AI. I enjoy 
   <a href="mailto:adishaj100@gmail.com"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" /></a>
 </p>
 
-<p align="center"><sub>Template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> via <a href="https://www.gitskins.com">GitSkins</a></sub></p>
